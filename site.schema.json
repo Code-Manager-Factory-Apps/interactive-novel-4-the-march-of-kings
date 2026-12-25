@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "theme": {
+    "primary": "#110e0f",
+    "accent": "#a82431",
+    "surface": "#1a1517",
+    "text": "#ece3d5"
+  },
+  "meta": {
+    "title": "The Story Library — Four Interactive Novels",
+    "description": "A shelf of four original interactive novels: courtly choices, contested crowns, and kingdoms shaped by your hand."
+  },
+  "hero": {
+    "headline": "Four books. Four crowns to carry.",
+    "subheadline": "Enter a world where a promise can hold a border, a whisper can unseat a lord, and every hard-won choice leaves its mark.",
+    "cta_label": "Continue the March",
+    "cta_href": "index.html?play=1",
+    "image": ""
+  },
+  "sections": [
+    {
+      "id": "collection",
+      "type": "book-grid",
+      "heading": "Choose your chronicle",
+      "items": [
+        {
+          "id": "book-one",
+          "name": "The Ashen Crown",
+          "price": "Book I",
+          "description": "A vacant throne draws old loyalties and dangerous ambitions into the light.",
+          "image": ""
+        },
+        {
+          "id": "book-two",
+          "name": "The Lantern Sea",
+          "price": "Book II",
+          "description": "Steer a fragile alliance through bright ports, deep waters, and divided houses.",
+          "image": ""
+        },
+        {
+          "id": "book-three",
+          "name": "The Winter Oath",
+          "price": "Book III",
+          "description": "A sworn bond binds a hard country together as its old order begins to thaw.",
+          "image": ""
+        },
+        {
+          "id": "book-four",
+          "name": "The March of Kings",
+          "price": "Book IV · Now open",
+          "description": "Keep Dunhald standing through vassal intrigue, a marriage pact, and a winter siege.",
+          "image": ""
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "note": "Four tales, written in the choosing."
+  }
+}

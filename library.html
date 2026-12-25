@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#110e0f">
+  <meta name="description" content="A shelf of four original interactive novels: courtly choices, contested crowns, and kingdoms shaped by your hand.">
+  <title>The Story Library — Four Interactive Novels</title>
+  <link rel="stylesheet" href="css/library.css">
+</head>
+<body>
+  <a class="skip-link" href="#library">Skip to the library</a>
+  <header class="masthead" id="top">
+    <a class="wordmark" href="library.html" aria-label="The Story Library, home">
+      <span class="wordmark-mark" aria-hidden="true">✦</span>
+      <span>THE STORY LIBRARY<small>Four lives of power and consequence</small></span>
+    </a>
+    <a class="masthead-link" href="index.html">Return to Book IV <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="library">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> A shelf of branching histories</p>
+        <h1 id="hero-title">Four books.<br><em>Four crowns to carry.</em></h1>
+        <p class="hero-intro">Enter a world where a promise can hold a border, a whisper can unseat a lord, and every hard-won choice leaves its mark.</p>
+        <a class="hero-cta" href="index.html?play=1">Continue the March <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-ornament" aria-hidden="true">
+        <div class="ornament-ring ring-one"></div><div class="ornament-ring ring-two"></div>
+        <span class="ornament-star star-a">✦</span><span class="ornament-star star-b">✧</span>
+        <span class="ornament-line"></span><span class="ornament-seal">IV</span>
+        <span class="ornament-caption">A winter<br>at the frontier</span>
+      </div>
+    </section>
+
+    <section class="shelf-section" aria-labelledby="shelf-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">The collection <span class="eyebrow-rule"></span></p><h2 id="shelf-title">Choose your chronicle</h2></div>
+        <p class="section-note">Read in any order. Each story is a world of its own.</p>
+      </div>
+
+      <div class="book-grid">
+        <article class="book-card book-one" id="book-one">
+          <a class="book-link" href="../book-1/index.html" aria-label="Open Book I, The Ashen Crown">
+            <div class="book-art" aria-hidden="true"><span class="art-number">I</span><span class="art-sigil">♜</span><span class="art-rule"></span><span class="art-caption">A realm<br>in reckoning</span></div>
+            <div class="book-copy"><p class="book-kicker">Book I <span>·</span> The first chronicle</p><h3>The Ashen Crown</h3><p class="book-description">A vacant throne draws old loyalties and dangerous ambitions into the light.</p><span class="book-action">Open the book <span aria-hidden="true">↗</span></span></div>
+          </a>
+        </article>
+        <article class="book-card book-two" id="book-two">
+          <a class="book-link" href="../book-2/index.html" aria-label="Open Book II, The Lantern Sea">
+            <div class="book-art" aria-hidden="true"><span class="art-number">II</span><span class="art-sigil">☼</span><span class="art-rule"></span><span class="art-caption">Beyond the<br>salt road</span></div>
+            <div class="book-copy"><p class="book-kicker">Book II <span>·</span> The second chronicle</p><h3>The Lantern Sea</h3><p class="book-description">Steer a fragile alliance through bright ports, deep waters, and divided houses.</p><span class="book-action">Open the book <span aria-hidden="true">↗</span></span></div>
+          </a>
+        </article>
+        <article class="book-card book-three" id="book-three">
+          <a class="book-link" href="../book-3/index.html" aria-label="Open Book III, The Winter Oath">
+            <div class="book-art" aria-hidden="true"><span class="art-number">III</span><span class="art-sigil">❖</span><span class="art-rule"></span><span class="art-caption">A vow kept<br>in the cold</span></div>
+            <div class="book-copy"><p class="book-kicker">Book III <span>·</span> The third chronicle</p><h3>The Winter Oath</h3><p class="book-description">A sworn bond binds a hard country together as its old order begins to thaw.</p><span class="book-action">Open the book <span aria-hidden="true">↗</span></span></div>
+          </a>
+        </article>
+        <article class="book-card book-four" id="book-four">
+          <a class="book-link" href="index.html?play=1" aria-label="Play Book IV, The March of Kings">
+            <div class="book-art" aria-hidden="true"><span class="art-number">IV</span><span class="art-sigil">♛</span><span class="art-rule"></span><span class="art-caption">Hold the<br>Thornmark</span><span class="current-stamp">Now open</span></div>
+            <div class="book-copy"><p class="book-kicker">Book IV <span>·</span> The newest chronicle</p><h3>The March of Kings</h3><p class="book-description">Keep Dunhald standing through vassal intrigue, a marriage pact, and a winter siege.</p><span class="book-action" id="book-four-action">Begin the march <span aria-hidden="true">→</span></span><span class="resume-note" id="resume-note" aria-live="polite">Your frontier awaits.</span></div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="reading-note" aria-label="About these stories">
+      <span class="note-star" aria-hidden="true">✦</span>
+      <p>These are stories made of choices. Take your time; the page will keep your place in the newest chronicle.</p>
+      <a href="index.html?play=1">Enter Book IV <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+  <footer class="site-footer"><span>THE STORY LIBRARY</span><span>Four tales, written in the choosing.</span><a href="#top">Back to top ↑</a></footer>
+
+  <script>
+    (() => {
+      const action = document.getElementById('book-four-action');
+      const note = document.getElementById('resume-note');
+      try {
+        const saved = JSON.parse(localStorage.getItem('mok_save_v1') || 'null');
+        const state = saved && (saved.state || saved);
+        if (state && (state.started || state.sceneId !== 'ch1_start')) {
+          action.innerHTML = 'Resume your march <span aria-hidden="true">→</span>';
+          note.textContent = 'A saved chapter is ready to resume.';
+        }
+      } catch (_) {
+        note.textContent = 'Your frontier awaits.';
+      }
+    })();
+  </script>
+</body>
+</html>
