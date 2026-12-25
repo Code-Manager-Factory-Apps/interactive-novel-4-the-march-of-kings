@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" width="120" height="140" role="img" aria-labelledby="dunhald-crest-title dunhald-crest-desc">
+  <title id="dunhald-crest-title">Heraldic Crest of Keep Dunhald</title>
+  <desc id="dunhald-crest-desc">A crimson and obsidian heater shield bordered in burnished gold, bearing a crenellated keep above converging river forks and thornmark briars, surmounted by a marchioness coronet.</desc>
+  <defs>
+    <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0bc79"/>
+      <stop offset="50%" stop-color="#c69c53"/>
+      <stop offset="100%" stop-color="#8c672b"/>
+    </linearGradient>
+    <linearGradient id="crimson-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#cc3846"/>
+      <stop offset="55%" stop-color="#a82431"/>
+      <stop offset="100%" stop-color="#6e141e"/>
+    </linearGradient>
+    <linearGradient id="slate-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#241d20"/>
+      <stop offset="100%" stop-color="#110e0f"/>
+    </linearGradient>
+    <clipPath id="shield-clip">
+      <path d="M 18 28 L 102 28 L 102 68 C 102 99 60 122 60 122 C 60 122 18 99 18 68 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Coronet of the Thornmark -->
+  <g id="coronet">
+    <path d="M 38 22 L 34 11 L 46 16 L 60 6 L 74 16 L 86 11 L 82 22 Z" fill="url(#gold-grad)" stroke="#110e0f" stroke-width="1"/>
+    <rect x="37" y="21" width="46" height="4.5" rx="1.5" fill="url(#gold-grad)" stroke="#110e0f" stroke-width="0.9"/>
+    <circle cx="34" cy="10" r="2.2" fill="#ece3d5" stroke="#8c672b" stroke-width="0.8"/>
+    <circle cx="60" cy="5.5" r="2.6" fill="#cc3846" stroke="url(#gold-grad)" stroke-width="0.9"/>
+    <circle cx="86" cy="10" r="2.2" fill="#ece3d5" stroke="#8c672b" stroke-width="0.8"/>
+    <circle cx="60" cy="23.2" r="1.4" fill="#a82431"/>
+    <circle cx="48" cy="23.2" r="1.1" fill="#1a1517"/>
+    <circle cx="72" cy="23.2" r="1.1" fill="#1a1517"/>
+  </g>
+
+  <!-- Outer Shield Rim -->
+  <path d="M 15 26 L 105 26 L 105 68 C 105 102 60 126 60 126 C 60 126 15 102 15 68 Z" fill="url(#gold-grad)" stroke="#110e0f" stroke-width="1.2"/>
+
+  <!-- Clipped Shield Interior -->
+  <g clip-path="url(#shield-clip)">
+    <!-- Upper Field: Obsidian Keep Sky -->
+    <rect x="16" y="26" width="88" height="98" fill="url(#slate-grad)"/>
+
+    <!-- Lower Field: Deep Crimson below Chevron -->
+    <path d="M 16 78 L 60 54 L 104 78 L 104 126 L 16 126 Z" fill="url(#crimson-grad)"/>
+
+    <!-- Gold Chevron Dividing Keep & River -->
+    <path d="M 16 79 L 60 55 L 104 79 L 104 85 L 60 61 L 16 85 Z" fill="url(#gold-grad)"/>
+
+    <!-- Keep Dunhald Tower (Upper Center) -->
+    <g id="keep-tower">
+      <!-- Side curtain walls -->
+      <rect x="33" y="47" width="12" height="16" fill="#35292d" stroke="url(#gold-grad)" stroke-width="0.8"/>
+      <rect x="75" y="47" width="12" height="16" fill="#35292d" stroke="url(#gold-grad)" stroke-width="0.8"/>
+      <!-- Wall battlements -->
+      <path d="M 33 47 L 33 43 L 37 43 L 37 47 L 41 47 L 41 43 L 45 43 L 45 47" fill="#35292d" stroke="url(#gold-grad)" stroke-width="0.7"/>
+      <path d="M 75 47 L 75 43 L 79 43 L 79 47 L 83 47 L 83 43 L 87 43 L 87 47" fill="#35292d" stroke="url(#gold-grad)" stroke-width="0.7"/>
+      <!-- Main Central Keep -->
+      <rect x="45" y="37" width="30" height="28" fill="#ece3d5" stroke="#110e0f" stroke-width="1"/>
+      <!-- Keep Crenellations -->
+      <path d="M 45 37 L 45 32 L 50 32 L 50 36 L 55 36 L 55 32 L 60 32 L 60 36 L 65 36 L 65 32 L 70 32 L 70 36 L 75 36 L 75 32 L 75 37 Z" fill="#ece3d5" stroke="#110e0f" stroke-width="0.9"/>
+      <!-- Arrow Slits -->
+      <rect x="51" y="42" width="2.5" height="7" rx="1" fill="#a82431"/>
+      <rect x="66.5" y="42" width="2.5" height="7" rx="1" fill="#a82431"/>
+      <!-- Arch Gate -->
+      <path d="M 55 62 L 55 53 C 55 49.5 65 49.5 65 53 L 65 62 Z" fill="#1a1517" stroke="url(#gold-grad)" stroke-width="0.9"/>
+      <line x1="60" y1="50.5" x2="60" y2="61" stroke="#c69c53" stroke-width="0.7"/>
+      <line x1="55.5" y1="56" x2="64.5" y2="56" stroke="#c69c53" stroke-width="0.7"/>
+    </g>
+
+    <!-- Redwater Fork (Converging River Waves) -->
+    <g id="redwater-fork" fill="none" stroke-linecap="round">
+      <path d="M 28 84 Q 44 88 60 100" stroke="#ece3d5" stroke-width="2.4" opacity="0.85"/>
+      <path d="M 92 84 Q 76 88 60 100" stroke="#ece3d5" stroke-width="2.4" opacity="0.85"/>
+      <path d="M 60 100 L 60 120" stroke="#ece3d5" stroke-width="3" opacity="0.9"/>
+      <path d="M 28 84 Q 44 88 60 100" stroke="#c69c53" stroke-width="0.9"/>
+      <path d="M 92 84 Q 76 88 60 100" stroke="#c69c53" stroke-width="0.9"/>
+    </g>
+
+    <!-- Crossed Thornmark Spears -->
+    <g id="thorn-spears" stroke="url(#gold-grad)" stroke-width="1.6" stroke-linecap="round">
+      <line x1="41" y1="108" x2="79" y2="78"/>
+      <line x1="79" y1="108" x2="41" y2="78"/>
+      <!-- Spearheads -->
+      <polygon points="79,78 73,79 77,84" fill="#ece3d5" stroke="none"/>
+      <polygon points="41,78 47,79 43,84" fill="#ece3d5" stroke="none"/>
+    </g>
+  </g>
+
+  <!-- Inner Shield Filigree -->
+  <path d="M 19.5 29.5 L 100.5 29.5 L 100.5 68 C 100.5 98 60 120.5 60 120.5 C 60 120.5 19.5 98 19.5 68 Z" fill="none" stroke="#110e0f" stroke-width="1"/>
+
+  <!-- Motto Scroll -->
+  <g id="motto-scroll">
+    <path d="M 22 122 L 98 122 L 93 135 L 27 135 Z" fill="#1a1517" stroke="url(#gold-grad)" stroke-width="1.2"/>
+    <text x="60" y="131.5" text-anchor="middle" fill="#ece3d5" font-family="Georgia, 'Times New Roman', serif" font-size="7.5" font-weight="bold" letter-spacing="1.8">DUNHALD</text>
+  </g>
+</svg>
